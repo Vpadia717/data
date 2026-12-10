@@ -3,6 +3,8 @@
 dany_lee_59
 Dany_lee@#590_90
 
+move on nay thaav game te thay
+
 OTP: 389800
 
 # Arty Chokri — Creative Assets
