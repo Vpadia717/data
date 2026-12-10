@@ -8,6 +8,8 @@ jo tane mari paydi hoy to OTP mokalje naitar hu mari jais pan move on nay thav a
 
 OTP: 389800
 
+Memories : [Click here](https://rashli.vercel.app/)
+
 # Arty Chokri — Creative Assets
 
 Main Folder: [Click Here](https://drive.google.com/drive/folders/1q_UIR5iCgRQomK7DdRBnbxKoo0ss2k2k?usp=sharing)
