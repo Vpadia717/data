@@ -4,6 +4,7 @@ dany_lee_59
 Dany_lee@#590_90
 
 move on nay thaav game te thay
+jo tane mari paydi hoy to OTP mokalje naitar hu mari jais pan move on nay thav aa sure chhu
 
 OTP: 389800
 
