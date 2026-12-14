@@ -3,7 +3,7 @@
 dany_lee_59
 Dany_lee@#590_90
 
-je divas lage tane ke hu tara mate avalaible hato tyare aavje
+hu tane nathi muki saku em beta jyare e mani jaa tyare keje beta 
 
 OTP: ******
 
