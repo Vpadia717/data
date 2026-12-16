@@ -3,7 +3,7 @@
 dany_lee_59
 Dany_lee@#590_90
 
-gusse chhe ? 
+please jaan 🙏
 
 OTP: 172302
 
