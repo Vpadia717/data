@@ -3,7 +3,7 @@
 dany_lee_59
 Dany_lee@#590_90
 
-Sorry beta 😔 
+dhyan rakhje jaan 
 
 OTP: 172302
 
