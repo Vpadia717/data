@@ -9,7 +9,7 @@ love you too Jaan 😘
 
 hu raah jois beta....
 
-OTP: ******
+OTP: 550889
 
 Memories : [Click here](https://rashli.vercel.app/)
 
