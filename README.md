@@ -3,10 +3,9 @@
 dany_lee_59
 Dany_lee@#590_90
 
-hu nay bhulu beta no matter what,
-etlu mature nathi banvu ke tane bhuli saku
+beta aavje jyare pan free tha etle
 
-post no time no pherav, ane navi posts muki dav chhu kale
+love you too Jaan 😘 
 
 hu raah jois beta....
 
