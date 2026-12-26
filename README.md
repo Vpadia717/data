@@ -3,13 +3,11 @@
 dany_lee_59
 Dany_lee@#590_90
 
-beta aavje jyare pan free tha etle
-
 love you too Jaan 😘 
 
 hu raah jois beta....
 
-OTP: 218605
+OTP: ******
 
 ## Link
 
