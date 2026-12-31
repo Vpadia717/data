@@ -15,6 +15,28 @@ https://swing-scanner-market-7f42.vercel.app/
 
 Memories : [Click here](https://rashli.vercel.app/)
 
+## 🎉 New Year 2027 Surprise — For My Dearest Rashlii
+
+> **Thank you for everything, my jaan.**
+> Thank you for staying beside me through every high, every storm, every late night, and every quiet silence of 2026.
+>
+> **love you too Jaan 😘**
+>
+> *hu raah jois beta....*
+>
+> — Forever yours, **Vivek (Your Coconut)** ❤️
+
+**Memories :** [Click here](https://rashli.vercel.app/)  
+**My Full 2027 Love Letter :** [Read the letter](https://rashli.vercel.app/letter)  
+**33 Unique Moments :** [Open the gallery](https://rashli.vercel.app/gallery)  
+**Our Timeline :** [Walk through our journey](https://rashli.vercel.app/journey)
+
+### ✨ What's Inside the 2027 Edition
+- **Architectural Editorial Design** — Warm blush ivory (`#f5e9e7`), deep velvet wine (`#1b0e14`), and crimson rose (`#9e1f3e`) with **Onest**, **Manrope**, and **Caveat** typography.
+- **Ultra-Smooth Motion** — Powered by **Lenis** + **GSAP ScrollTrigger** with opposing-speed depth parallax.
+- **Real Alpha Cutouts & Color Grading** — 43 unique, deduplicated, per-shoot color-graded WebP memories and true transparent cutouts of us admiring each other.
+- **Live IST Midnight Celebration** — Built for `01 January 2027 · 00:00 IST`, with a full 4-chapter unsealable love letter and interactive vows.
+
 # Arty Chokri — Creative Assets
 
 Main Folder: [Click Here](https://drive.google.com/drive/folders/1q_UIR5iCgRQomK7DdRBnbxKoo0ss2k2k?usp=sharing)
